@@ -33,7 +33,7 @@
 #define SPLIT_TRANSPORT_MIRROR
 
 // Bit-c MCUs
-#define DISABLE_BITC_LED
+// #define DISABLE_BITC_LED
 
 // Key LEDs (RGB)
 
