@@ -236,8 +236,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   */
 
    [_ADJUST] = LAYOUT(
-			  QWERTY,   XXXXXXX,  XXXXXXX,  EE_CLR,   XXXXXXX,                       KC_F7,    KC_F8,    KC_F9,  RGB_VAD,  RGB_VAI,
-    XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,                       KC_F4,    KC_F5,    KC_F6,  RGB_TOG,  XXXXXXX,   XXXXXXX,
+			  QWERTY,   XXXXXXX,  XXXXXXX,  EE_CLR,   XXXXXXX,                       KC_F7,    KC_F8,    KC_F9,  UG_VALD,  UG_VALU,
+    XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,                       KC_F4,    KC_F5,    KC_F6,  UG_TOGG,  XXXXXXX,   XXXXXXX,
 	XXXXXXX,  XXXXXXX,  XXXXXXX,  COLEMAK,  XXXXXXX,  XXXXXXX,                       KC_F1,    KC_F2,    KC_F3,  KC_F12,  XXXXXXX,   XXXXXXX,
 								  _______,  _______,  _______,  _______,   _______,  _______,   KC_F10,   KC_F11
  )

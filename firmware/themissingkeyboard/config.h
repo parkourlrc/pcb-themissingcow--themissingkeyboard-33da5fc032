@@ -24,7 +24,6 @@
 #define MATRIX_COL_PINS { F6, F7, B1, B3, B2, B6 }
 #define MATRIX_ROWS 8  // Split doubles rows
 #define MATRIX_COLS 6
-#define DEBOUNCE 5
 
 // Split comms
 
@@ -39,13 +38,12 @@
 // Key LEDs (RGB)
 
 #define WS2812_DI_PIN D3
-#define RGB_DISABLE_WHEN_USB_SUSPENDED
+#define RGB_MATRIX_SLEEP
 
 #ifdef RGBLIGHT_ENABLE
 #define RGBLIGHT_SLEEP
 #define RGBLIGHT_SPLIT
-#define DRIVER_LED_TOTAL 42
-#define RGBLED_NUM 42
+#define RGBLIGHT_LED_COUNT 42
 #define RGBLED_SPLIT { 21, 21 }
 #endif
 
